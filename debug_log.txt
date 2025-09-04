@@ -1,0 +1,288 @@
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: {"device":"ESP8266","timestamp":"2025-09-04 11:39:39","ph":5.75,"tds":2238.77,"turbidity":29.94,"ec":4477.54}
+Raw POST: {"device":"ESP8266","timestamp":"2025-09-04 11:39:39","ph":5.75,"tds":2238.77,"turbidity":29.94,"ec":4477.54}
+Raw POST: 
+Raw POST: {"ph":5.78,"tds":2238.77,"turbidity":29.79,"ec":4477.54,"device":"ESP8266","timestamp":"2025-09-04 11:53:44"}
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: 
+Raw POST: {"ph":5.7,"tds":2238.77,"turbidity":31.7,"ec":4477.54,"device":"ESP8266","timestamp":"2025-09-04 11:54:44"}
+Raw POST: {"ph":5.81,"tds":2233.89,"turbidity":31.5,"ec":4467.77,"device":"ESP8266","timestamp":"2025-09-04 11:55:44"}
+Raw POST: {"ph":5.75,"tds":2236.33,"turbidity":30.33,"ec":4472.66,"device":"ESP8266","timestamp":"2025-09-04 11:56:45"}
+Raw POST: {"ph":5.81,"tds":2236.33,"turbidity":32.33,"ec":4472.66,"device":"ESP8266","timestamp":"2025-09-04 11:57:45"}
+Raw POST: {"ph":5.81,"tds":2238.77,"turbidity":28.23,"ec":4477.54,"device":"ESP8266","timestamp":"2025-09-04 11:58:45"}
+Raw POST: {"ph":5.78,"tds":2238.77,"turbidity":27.89,"ec":4477.54,"device":"ESP8266","timestamp":"2025-09-04 11:59:45"}
+Raw POST: {"ph":5.78,"tds":2233.89,"turbidity":31.21,"ec":4467.77,"device":"ESP8266","timestamp":"2025-09-04 12:00:45"}
+Raw POST: 
+Raw POST: 
+Raw POST: {"ph":5.75,"tds":2238.77,"turbidity":30.57,"ec":4477.54,"device":"ESP8266","timestamp":"2025-09-04 12:01:45"}
+Raw POST: {"ph":5.81,"tds":2241.21,"turbidity":30.28,"ec":4482.42,"device":"ESP8266","timestamp":"2025-09-04 12:02:45"}
+Raw POST: {"ph":5.78,"tds":2238.77,"turbidity":29.01,"ec":4477.54,"device":"ESP8266","timestamp":"2025-09-04 12:03:45"}
+Raw POST: {"ph":5.81,"tds":2236.33,"turbidity":31.36,"ec":4472.66,"device":"ESP8266","timestamp":"2025-09-04 12:04:45"}
+Raw POST: {"ph":5.81,"tds":2236.33,"turbidity":32.72,"ec":4472.66,"device":"ESP8266","timestamp":"2025-09-04 12:05:45"}
+Raw POST: {"ph":5.81,"tds":2233.89,"turbidity":29.45,"ec":4467.77,"device":"ESP8266","timestamp":"2025-09-04 12:06:45"}
+Raw POST: {"ph":5.78,"tds":2233.89,"turbidity":31.11,"ec":4467.77,"device":"ESP8266","timestamp":"2025-09-04 12:07:45"}
+Raw POST: {"ph":5.78,"tds":2236.33,"turbidity":31.26,"ec":4472.66,"device":"ESP8266","timestamp":"2025-09-04 12:08:45"}
+Raw POST: {"ph":5.83,"tds":2236.33,"turbidity":32.53,"ec":4472.66,"device":"ESP8266","timestamp":"2025-09-04 12:09:46"}
+Raw POST: {"ph":5.81,"tds":2233.89,"turbidity":31.36,"ec":4467.77,"device":"ESP8266","timestamp":"2025-09-04 12:10:46"}
+Raw POST: {"ph":5.81,"tds":2233.89,"turbidity":31.26,"ec":4467.77,"device":"ESP8266","timestamp":"2025-09-04 12:11:46"}
+Raw POST: {"ph":5.81,"tds":2231.45,"turbidity":30.57,"ec":4462.89,"device":"ESP8266","timestamp":"2025-09-04 12:12:46"}
+Raw POST: {"ph":5.75,"tds":2233.89,"turbidity":30.23,"ec":4467.77,"device":"ESP8266","timestamp":"2025-09-04 12:13:46"}
+Raw POST: 
+Raw POST: {"ph":5.83,"tds":2236.33,"turbidity":29.94,"ec":4472.66,"device":"ESP8266","timestamp":"2025-09-04 12:14:46"}
+Raw POST: {"ph":5.81,"tds":2231.45,"turbidity":31.21,"ec":4462.89,"device":"ESP8266","timestamp":"2025-09-04 12:15:46"}
+Raw POST: {"ph":5.81,"tds":2231.45,"turbidity":32.67,"ec":4462.89,"device":"ESP8266","timestamp":"2025-09-04 12:16:46"}
+Raw POST: {"ph":5.81,"tds":2233.89,"turbidity":31.84,"ec":4467.77,"device":"ESP8266","timestamp":"2025-09-04 12:17:46"}
+Raw POST: {"ph":5.81,"tds":2238.77,"turbidity":29.99,"ec":4477.54,"device":"ESP8266","timestamp":"2025-09-04 12:18:46"}
+Raw POST: {"ph":5.81,"tds":2238.77,"turbidity":30.48,"ec":4477.54,"device":"ESP8266","timestamp":"2025-09-04 12:19:46"}
+Raw POST: {"ph":5.78,"tds":2233.89,"turbidity":27.99,"ec":4467.77,"device":"ESP8266","timestamp":"2025-09-04 12:20:46"}
+Raw POST: {"ph":5.86,"tds":2236.33,"turbidity":30.77,"ec":4472.66,"device":"ESP8266","timestamp":"2025-09-04 12:21:46"}
+Raw POST: {"ph":5.83,"tds":2236.33,"turbidity":28.18,"ec":4472.66,"device":"ESP8266","timestamp":"2025-09-04 12:22:46"}
+Raw POST: {"ph":5.83,"tds":2229,"turbidity":32.53,"ec":4458.01,"device":"ESP8266","timestamp":"2025-09-04 12:23:46"}
+Raw POST: {"ph":5.83,"tds":2233.89,"turbidity":30.92,"ec":4467.77,"device":"ESP8266","timestamp":"2025-09-04 12:24:46"}
+Raw POST: {"ph":5.73,"tds":2292.48,"turbidity":28.23,"ec":4584.96,"device":"ESP8266","timestamp":"2025-09-04 12:25:46"}
+Raw POST: {"ph":5.86,"tds":2229,"turbidity":31.31,"ec":4458.01,"device":"ESP8266","timestamp":"2025-09-04 12:26:47"}
+Raw POST: {"ph":5.83,"tds":2233.89,"turbidity":31.6,"ec":4467.77,"device":"ESP8266","timestamp":"2025-09-04 12:27:47"}
+Raw POST: {"ph":5.83,"tds":2231.45,"turbidity":27.74,"ec":4462.89,"device":"ESP8266","timestamp":"2025-09-04 12:28:47"}
+Raw POST: {"ph":5.83,"tds":2233.89,"turbidity":31.4,"ec":4467.77,"device":"ESP8266","timestamp":"2025-09-04 12:29:47"}
+Raw POST: {"ph":5.81,"tds":2229,"turbidity":31.36,"ec":4458.01,"device":"ESP8266","timestamp":"2025-09-04 12:31:06"}
+Raw POST: {"ph":5.83,"tds":2229,"turbidity":32.43,"ec":4458.01,"device":"ESP8266","timestamp":"2025-09-04 12:32:06"}
+Raw POST: {"ph":5.78,"tds":2231.45,"turbidity":27.89,"ec":4462.89,"device":"ESP8266","timestamp":"2025-09-04 12:33:06"}
+Raw POST: {"ph":5.83,"tds":2231.45,"turbidity":32.19,"ec":4462.89,"device":"ESP8266","timestamp":"2025-09-04 12:34:06"}
+Raw POST: {"ph":5.83,"tds":2229,"turbidity":28.96,"ec":4458.01,"device":"ESP8266","timestamp":"2025-09-04 12:35:06"}
+Raw POST: {"ph":5.83,"tds":2229,"turbidity":31.21,"ec":4458.01,"device":"ESP8266","timestamp":"2025-09-04 12:36:06"}
+Raw POST: 
+Raw POST: {"ph":5.83,"tds":2231.45,"turbidity":32.23,"ec":4462.89,"device":"ESP8266","timestamp":"2025-09-04 12:37:06"}
+Raw POST: 
+Raw POST: {"ph":5.81,"tds":2229,"turbidity":28.62,"ec":4458.01,"device":"ESP8266","timestamp":"2025-09-04 12:38:06"}
+Raw POST: {"ph":5.89,"tds":2231.45,"turbidity":31.45,"ec":4462.89,"device":"ESP8266","timestamp":"2025-09-04 12:39:06"}
+Raw POST: {"ph":5.91,"tds":2226.56,"turbidity":31.55,"ec":4453.12,"device":"ESP8266","timestamp":"2025-09-04 12:40:07"}
+Raw POST: {"ph":5.97,"tds":2231.45,"turbidity":31.75,"ec":4462.89,"device":"ESP8266","timestamp":"2025-09-04 12:41:07"}
+Raw POST: {"ph":5.97,"tds":2226.56,"turbidity":31.89,"ec":4453.12,"device":"ESP8266","timestamp":"2025-09-04 12:42:07"}
+Raw POST: {"ph":6.02,"tds":2229,"turbidity":29.94,"ec":4458.01,"device":"ESP8266","timestamp":"2025-09-04 12:43:07"}
+Raw POST: {"ph":6,"tds":2226.56,"turbidity":30.48,"ec":4453.12,"device":"ESP8266","timestamp":"2025-09-04 12:44:07"}
+Raw POST: {"ph":5.97,"tds":2231.45,"turbidity":28.87,"ec":4462.89,"device":"ESP8266","timestamp":"2025-09-04 12:45:07"}
+Raw POST: {"ph":6.05,"tds":2226.56,"turbidity":30.04,"ec":4453.12,"device":"ESP8266","timestamp":"2025-09-04 12:46:07"}
+Raw POST: {"ph":6.05,"tds":2229,"turbidity":29.3,"ec":4458.01,"device":"ESP8266","timestamp":"2025-09-04 12:47:07"}
+Raw POST: {"ph":6.05,"tds":2233.89,"turbidity":29.99,"ec":4467.77,"device":"ESP8266","timestamp":"2025-09-04 12:48:07"}
+Raw POST: {"ph":6.05,"tds":2229,"turbidity":32.82,"ec":4458.01,"device":"ESP8266","timestamp":"2025-09-04 12:49:07"}
+Raw POST: {"ph":6.08,"tds":2231.45,"turbidity":29.74,"ec":4462.89,"device":"ESP8266","timestamp":"2025-09-04 12:50:09"}
+Raw POST: {"ph":6,"tds":2231.45,"turbidity":30.09,"ec":4462.89,"device":"ESP8266","timestamp":"2025-09-04 12:51:09"}
+Raw POST: {"ph":6.1,"tds":2231.45,"turbidity":30.28,"ec":4462.89,"device":"ESP8266","timestamp":"2025-09-04 12:52:09"}
+Raw POST: {"ph":6.1,"tds":2229,"turbidity":31.89,"ec":4458.01,"device":"ESP8266","timestamp":"2025-09-04 12:53:10"}
+Raw POST: {"ph":6.1,"tds":2224.12,"turbidity":29.94,"ec":4448.24,"device":"ESP8266","timestamp":"2025-09-04 12:54:10"}
+Raw POST: {"ph":6.1,"tds":2226.56,"turbidity":27.94,"ec":4453.12,"device":"ESP8266","timestamp":"2025-09-04 12:55:13"}
+Raw POST: {"ph":6.05,"tds":2229,"turbidity":31.6,"ec":4458.01,"device":"ESP8266","timestamp":"2025-09-04 12:56:13"}
+Raw POST: {"ph":6.1,"tds":2226.56,"turbidity":28.33,"ec":4453.12,"device":"ESP8266","timestamp":"2025-09-04 12:57:13"}
+Raw POST: {"ph":6.13,"tds":2226.56,"turbidity":31.26,"ec":4453.12,"device":"ESP8266","timestamp":"2025-09-04 12:59:24"}
+Raw POST: {"ph":6.1,"tds":2224.12,"turbidity":32.82,"ec":4448.24,"device":"ESP8266","timestamp":"2025-09-04 13:00:24"}
+Raw POST: {"ph":6.1,"tds":2224.12,"turbidity":32.87,"ec":4448.24,"device":"ESP8266","timestamp":"2025-09-04 13:02:00"}
+Raw POST: {"ph":4.91,"tds":2258.3,"turbidity":30.48,"ec":4516.6,"device":"ESP8266","timestamp":"2025-09-04 13:03:34"}
+Raw POST: {"ph":4.99,"tds":2250.98,"turbidity":34.87,"ec":4501.95,"device":"ESP8266","timestamp":"2025-09-04 13:04:34"}
+Raw POST: 
+Raw POST: {"ph":5.02,"tds":2238.77,"turbidity":30.23,"ec":4477.54,"device":"ESP8266","timestamp":"2025-09-04 13:05:34"}
+Raw POST: {"ph":6.19,"tds":2429.2,"turbidity":31.45,"ec":4858.4,"device":"ESP8266","timestamp":"2025-09-04 13:06:48"}
+Raw POST: {"ph":6.19,"tds":2421.87,"turbidity":31.89,"ec":4843.75,"device":"ESP8266","timestamp":"2025-09-04 13:07:48"}
+Raw POST: {"ph":6.19,"tds":2414.55,"turbidity":18.03,"ec":4829.1,"device":"ESP8266","timestamp":"2025-09-04 13:08:48"}
+Raw POST: {"ph":6.19,"tds":2397.46,"turbidity":30.67,"ec":4794.92,"device":"ESP8266","timestamp":"2025-09-04 13:09:48"}
+Raw POST: {"ph":6.24,"tds":2397.46,"turbidity":26.28,"ec":4794.92,"device":"ESP8266","timestamp":"2025-09-04 13:10:48"}
+Raw POST: {"ph":6.21,"tds":2377.93,"turbidity":28.52,"ec":4755.86,"device":"ESP8266","timestamp":"2025-09-04 13:11:48"}
+Raw POST: {"ph":6.21,"tds":2358.4,"turbidity":31.06,"ec":4716.8,"device":"ESP8266","timestamp":"2025-09-04 13:14:09"}
+Raw POST: {"ph":6.27,"tds":2355.96,"turbidity":25.98,"ec":4711.91,"device":"ESP8266","timestamp":"2025-09-04 13:15:09"}
+Raw POST: {"ph":6.19,"tds":2348.63,"turbidity":18.46,"ec":4697.27,"device":"ESP8266","timestamp":"2025-09-04 13:16:09"}
+Raw POST: {"ph":6.24,"tds":2336.43,"turbidity":19.69,"ec":4672.85,"device":"ESP8266","timestamp":"2025-09-04 13:17:09"}
+Raw POST: {"ph":6.24,"tds":2331.54,"turbidity":18.61,"ec":4663.09,"device":"ESP8266","timestamp":"2025-09-04 13:18:09"}
+Raw POST: {"ph":6.19,"tds":2307.13,"turbidity":19.34,"ec":4614.26,"device":"ESP8266","timestamp":"2025-09-04 13:21:08"}
+Raw POST: {"ph":6.21,"tds":2299.8,"turbidity":19.83,"ec":4599.61,"device":"ESP8266","timestamp":"2025-09-04 13:22:08"}
+Raw POST: {"ph":6.21,"tds":2290.04,"turbidity":19.39,"ec":4580.08,"device":"ESP8266","timestamp":"2025-09-04 13:23:08"}
+Raw POST: {"ph":6.21,"tds":2280.27,"turbidity":31.01,"ec":4560.55,"device":"ESP8266","timestamp":"2025-09-04 13:24:11"}
+Raw POST: {"ph":6.19,"tds":2282.71,"turbidity":25.3,"ec":4565.43,"device":"ESP8266","timestamp":"2025-09-04 13:24:17"}
+Raw POST: {"ph":6.24,"tds":2285.16,"turbidity":19.73,"ec":4570.31,"device":"ESP8266","timestamp":"2025-09-04 13:24:23"}
+Raw POST: {"ph":6.24,"tds":2280.27,"turbidity":19.49,"ec":4560.55,"device":"ESP8266","timestamp":"2025-09-04 13:24:29"}
+Raw POST: {"ph":6.21,"tds":2275.39,"turbidity":30.53,"ec":4550.78,"device":"ESP8266","timestamp":"2025-09-04 13:24:35"}
+Raw POST: {"ph":6.19,"tds":2275.39,"turbidity":30.13,"ec":4550.78,"device":"ESP8266","timestamp":"2025-09-04 13:24:41"}
+Raw POST: {"ph":6.19,"tds":2280.27,"turbidity":18.42,"ec":4560.55,"device":"ESP8266","timestamp":"2025-09-04 13:24:47"}
+Raw POST: {"ph":6.16,"tds":2272.95,"turbidity":29.5,"ec":4545.9,"device":"ESP8266","timestamp":"2025-09-04 13:24:54"}
+Raw POST: {"ph":6.24,"tds":2275.39,"turbidity":29.94,"ec":4550.78,"device":"ESP8266","timestamp":"2025-09-04 13:25:00"}
+Raw POST: {"ph":6.21,"tds":2277.83,"turbidity":19.25,"ec":4555.66,"device":"ESP8266","timestamp":"2025-09-04 13:25:06"}
+Raw POST: {"ph":6.1,"tds":2268.07,"turbidity":26.57,"ec":4536.13,"device":"ESP8266","timestamp":"2025-09-04 13:25:12"}
+Raw POST: {"ph":6.21,"tds":2272.95,"turbidity":31.79,"ec":4545.9,"device":"ESP8266","timestamp":"2025-09-04 13:25:18"}
+Raw POST: {"ph":6.24,"tds":2275.39,"turbidity":21.98,"ec":4550.78,"device":"ESP8266","timestamp":"2025-09-04 13:25:24"}
+Raw POST: {"ph":6.16,"tds":2270.51,"turbidity":22.81,"ec":4541.02,"device":"ESP8266","timestamp":"2025-09-04 13:25:30"}
+Raw POST: {"ph":6.24,"tds":2268.07,"turbidity":32.09,"ec":4536.13,"device":"ESP8266","timestamp":"2025-09-04 13:25:36"}
+Raw POST: {"ph":6.21,"tds":2270.51,"turbidity":28.23,"ec":4541.02,"device":"ESP8266","timestamp":"2025-09-04 13:25:42"}
+Raw POST: {"ph":6.1,"tds":2270.51,"turbidity":18.42,"ec":4541.02,"device":"ESP8266","timestamp":"2025-09-04 13:25:48"}
+Raw POST: {"ph":6.24,"tds":2270.51,"turbidity":26.47,"ec":4541.02,"device":"ESP8266","timestamp":"2025-09-04 13:26:24"}
+Raw POST: {"ph":6.24,"tds":2265.62,"turbidity":23.93,"ec":4531.25,"device":"ESP8266","timestamp":"2025-09-04 13:26:30"}
+Raw POST: {"ph":6.21,"tds":2263.18,"turbidity":32.04,"ec":4526.37,"device":"ESP8266","timestamp":"2025-09-04 13:26:36"}
+Raw POST: {"ph":6.19,"tds":2268.07,"turbidity":27.4,"ec":4536.13,"device":"ESP8266","timestamp":"2025-09-04 13:26:42"}
+Raw POST: {"ph":6.19,"tds":2265.62,"turbidity":19.49,"ec":4531.25,"device":"ESP8266","timestamp":"2025-09-04 13:26:49"}
+Raw POST: {"ph":6.21,"tds":2255.86,"turbidity":31.21,"ec":4511.72,"device":"ESP8266","timestamp":"2025-09-04 13:26:55"}
+Raw POST: {"ph":6.21,"tds":2263.18,"turbidity":27.79,"ec":4526.37,"device":"ESP8266","timestamp":"2025-09-04 13:27:01"}
+Raw POST: {"ph":6.21,"tds":2268.07,"turbidity":18.95,"ec":4536.13,"device":"ESP8266","timestamp":"2025-09-04 13:27:07"}
+Raw POST: {"ph":6.16,"tds":2258.3,"turbidity":32.38,"ec":4516.6,"device":"ESP8266","timestamp":"2025-09-04 13:27:13"}
+Raw POST: {"ph":6.21,"tds":2265.62,"turbidity":22.76,"ec":4531.25,"device":"ESP8266","timestamp":"2025-09-04 13:27:19"}
+Raw POST: {"ph":6.27,"tds":2260.74,"turbidity":28.62,"ec":4521.48,"device":"ESP8266","timestamp":"2025-09-04 13:27:25"}
+Raw POST: {"ph":6.19,"tds":2263.18,"turbidity":31.5,"ec":4526.37,"device":"ESP8266","timestamp":"2025-09-04 13:27:34"}
+Raw POST: {"ph":6.19,"tds":2268.07,"turbidity":25.3,"ec":4536.13,"device":"ESP8266","timestamp":"2025-09-04 13:27:45"}
+Raw POST: {"ph":6.21,"tds":2260.74,"turbidity":23.35,"ec":4521.48,"device":"ESP8266","timestamp":"2025-09-04 13:27:51"}
+Raw POST: {"ph":6.24,"tds":2302.25,"turbidity":30.96,"ec":4604.49,"device":"ESP8266","timestamp":"2025-09-04 13:27:57"}
+Raw POST: {"ph":6.21,"tds":2260.74,"turbidity":18.66,"ec":4521.48,"device":"ESP8266","timestamp":"2025-09-04 13:28:03"}
+Raw POST: {"ph":6.24,"tds":2258.3,"turbidity":31.99,"ec":4516.6,"device":"ESP8266","timestamp":"2025-09-04 13:28:09"}
+Raw POST: {"ph":6.29,"tds":2265.62,"turbidity":18.46,"ec":4531.25,"device":"ESP8266","timestamp":"2025-09-04 13:28:15"}
+Raw POST: {"ph":6.21,"tds":2253.42,"turbidity":31.94,"ec":4506.84,"device":"ESP8266","timestamp":"2025-09-04 13:28:21"}
+Raw POST: {"ph":6.24,"tds":2258.3,"turbidity":27.25,"ec":4516.6,"device":"ESP8266","timestamp":"2025-09-04 13:28:27"}
+Raw POST: {"ph":6.27,"tds":2255.86,"turbidity":19.98,"ec":4511.72,"device":"ESP8266","timestamp":"2025-09-04 13:28:33"}
+Raw POST: {"ph":6.24,"tds":2255.86,"turbidity":20.17,"ec":4511.72,"device":"ESP8266","timestamp":"2025-09-04 13:30:04"}
+Raw POST: {"ph":6.19,"tds":2250.98,"turbidity":19.25,"ec":4501.95,"device":"ESP8266","timestamp":"2025-09-04 13:31:04"}
+Raw POST: {"ph":6.21,"tds":2243.65,"turbidity":25.4,"ec":4487.3,"device":"ESP8266","timestamp":"2025-09-04 13:32:04"}
+Raw POST: {"ph":6.21,"tds":2241.21,"turbidity":32.58,"ec":4482.42,"device":"ESP8266","timestamp":"2025-09-04 13:33:04"}
+Raw POST: {"ph":6.21,"tds":2248.54,"turbidity":20.76,"ec":4497.07,"device":"ESP8266","timestamp":"2025-09-04 13:34:07"}
+Raw POST: {"ph":6.24,"tds":2243.65,"turbidity":19.54,"ec":4487.3,"device":"ESP8266","timestamp":"2025-09-04 13:35:07"}
+Raw POST: {"ph":6.19,"tds":2241.21,"turbidity":18.61,"ec":4482.42,"device":"ESP8266","timestamp":"2025-09-04 13:36:07"}
+Raw POST: {"ph":6.21,"tds":2238.77,"turbidity":20.71,"ec":4477.54,"device":"ESP8266","timestamp":"2025-09-04 13:37:07"}
+Raw POST: {"ph":6.24,"tds":2236.33,"turbidity":30.18,"ec":4472.66,"device":"ESP8266","timestamp":"2025-09-04 13:38:07"}
+Raw POST: {"ph":6.27,"tds":2238.77,"turbidity":26.23,"ec":4477.54,"device":"ESP8266","timestamp":"2025-09-04 13:39:07"}
+Raw POST: {"ph":6.19,"tds":2241.21,"turbidity":20.71,"ec":4482.42,"device":"ESP8266","timestamp":"2025-09-04 13:40:07"}
+Raw POST: {"ph":6.27,"tds":2233.89,"turbidity":20.61,"ec":4467.77,"device":"ESP8266","timestamp":"2025-09-04 13:41:07"}
+Raw POST: {"ph":6.24,"tds":2233.89,"turbidity":27.74,"ec":4467.77,"device":"ESP8266","timestamp":"2025-09-04 13:42:07"}
+Raw POST: {"ph":6.27,"tds":2231.45,"turbidity":31.11,"ec":4462.89,"device":"ESP8266","timestamp":"2025-09-04 13:43:07"}
+Raw POST: {"ph":5.35,"tds":2258.3,"turbidity":21.39,"ec":4516.6,"device":"ESP8266","timestamp":"2025-09-04 13:45:40"}
+Raw POST: {"ph":5.37,"tds":2246.09,"turbidity":30.77,"ec":4492.19,"device":"ESP8266","timestamp":"2025-09-04 13:46:40"}
+Raw POST: {"ph":5.35,"tds":2238.77,"turbidity":23.88,"ec":4477.54,"device":"ESP8266","timestamp":"2025-09-04 13:47:42"}
+Raw POST: {"ph":6.19,"tds":2443.85,"turbidity":18.03,"ec":4887.7,"device":"ESP8266","timestamp":"2025-09-04 13:49:34"}
+Raw POST: {"ph":6.21,"tds":2426.76,"turbidity":18.95,"ec":4853.52,"device":"ESP8266","timestamp":"2025-09-04 13:50:34"}
+Raw POST: 
+Raw POST: {"ph":6.1,"tds":2414.55,"turbidity":29.35,"ec":4829.1,"device":"ESP8266","timestamp":"2025-09-04 13:51:34"}
+Raw POST: {"ph":6.19,"tds":2402.34,"turbidity":18.42,"ec":4804.69,"device":"ESP8266","timestamp":"2025-09-04 13:52:34"}
+Raw POST: {"ph":6.19,"tds":2390.14,"turbidity":17.98,"ec":4780.27,"device":"ESP8266","timestamp":"2025-09-04 13:53:34"}
+Raw POST: {"ph":6.21,"tds":2377.93,"turbidity":25.06,"ec":4755.86,"device":"ESP8266","timestamp":"2025-09-04 13:54:34"}
+Raw POST: {"ph":6.21,"tds":2363.28,"turbidity":28.91,"ec":4726.56,"device":"ESP8266","timestamp":"2025-09-04 13:55:34"}
+Raw POST: {"ph":5.32,"tds":2299.8,"turbidity":29.65,"ec":4599.61,"device":"ESP8266","timestamp":"2025-09-04 13:57:56"}
+Raw POST: {"ph":5.21,"tds":2258.3,"turbidity":31.94,"ec":4516.6,"device":"ESP8266","timestamp":"2025-09-04 13:58:56"}
+Raw POST: {"ph":5.24,"tds":2250.98,"turbidity":31.26,"ec":4501.95,"device":"ESP8266","timestamp":"2025-09-04 14:00:01"}
+Raw POST: {"ph":5.24,"tds":2241.21,"turbidity":29.01,"ec":4482.42,"device":"ESP8266","timestamp":"2025-09-04 14:01:02"}
+Raw POST: {"ph":5.26,"tds":2231.45,"turbidity":30.28,"ec":4462.89,"device":"ESP8266","timestamp":"2025-09-04 14:02:02"}
+Raw POST: {"ph":5.26,"tds":2221.68,"turbidity":29.55,"ec":4443.36,"device":"ESP8266","timestamp":"2025-09-04 14:03:02"}
+Raw POST: {"ph":5.02,"tds":2312.01,"turbidity":32.58,"ec":4624.02,"device":"ESP8266","timestamp":"2025-09-04 14:06:11"}
+Raw POST: {"ph":5.13,"tds":2292.48,"turbidity":34.53,"ec":4584.96,"device":"ESP8266","timestamp":"2025-09-04 14:07:11"}
+Raw POST: {"ph":5.24,"tds":2285.16,"turbidity":30.96,"ec":4570.31,"device":"ESP8266","timestamp":"2025-09-04 14:08:11"}
+Raw POST: {"ph":5.29,"tds":2265.62,"turbidity":34.04,"ec":4531.25,"device":"ESP8266","timestamp":"2025-09-04 14:09:11"}
+Raw POST: {"ph":5.29,"tds":2270.51,"turbidity":32.38,"ec":4541.02,"device":"ESP8266","timestamp":"2025-09-04 14:10:11"}
+Raw POST: {"ph":5.29,"tds":2270.51,"turbidity":32.38,"ec":4541.02,"device":"ESP8266","timestamp":"2025-09-04 14:11:11"}
+Raw POST: {"ph":5.29,"tds":2270.51,"turbidity":32.38,"ec":4541.02,"device":"ESP8266","timestamp":"2025-09-04 14:12:11"}
+Raw POST: {"ph":5.29,"tds":2270.51,"turbidity":32.38,"ec":4541.02,"device":"ESP8266","timestamp":"2025-09-04 14:13:11"}
+Raw POST: {"ph":5.29,"tds":2270.51,"turbidity":32.38,"ec":4541.02,"device":"ESP8266","timestamp":"2025-09-04 14:14:11"}
+Raw POST: {"ph":5.16,"tds":2368.16,"turbidity":30.38,"ec":4736.33,"device":"ESP8266","timestamp":"2025-09-04 14:43:09"}
+Raw POST: {"ph":5.37,"tds":2360.84,"turbidity":30.04,"ec":4721.68,"device":"ESP8266","timestamp":"2025-09-04 14:44:09"}
+Raw POST: {"ph":5.43,"tds":2353.52,"turbidity":30.28,"ec":4707.03,"device":"ESP8266","timestamp":"2025-09-04 14:45:09"}
+Raw POST: {"ph":5.54,"tds":2341.31,"turbidity":32.92,"ec":4682.62,"device":"ESP8266","timestamp":"2025-09-04 14:46:09"}
+Raw POST: {"ph":5.56,"tds":2338.87,"turbidity":29.84,"ec":4677.73,"device":"ESP8266","timestamp":"2025-09-04 14:47:09"}
+Raw POST: {"ph":5.59,"tds":2329.1,"turbidity":29.94,"ec":4658.2,"device":"ESP8266","timestamp":"2025-09-04 14:48:09"}
+Raw POST: {"ph":5.54,"tds":2321.78,"turbidity":38.04,"ec":4643.55,"device":"ESP8266","timestamp":"2025-09-04 14:49:09"}
+Raw POST: {"ph":5.48,"tds":2314.45,"turbidity":25.45,"ec":4628.91,"device":"ESP8266","timestamp":"2025-09-04 14:50:09"}
+Raw POST: {"ph":5.56,"tds":2307.13,"turbidity":25.2,"ec":4614.26,"device":"ESP8266","timestamp":"2025-09-04 14:51:09"}
+Raw POST: {"ph":5.59,"tds":2294.92,"turbidity":25.74,"ec":4589.84,"device":"ESP8266","timestamp":"2025-09-04 14:52:09"}
+Raw POST: {"ph":5.56,"tds":2290.04,"turbidity":28.43,"ec":4580.08,"device":"ESP8266","timestamp":"2025-09-04 14:53:09"}
+Raw POST: {"ph":5.59,"tds":2277.83,"turbidity":31.16,"ec":4555.66,"device":"ESP8266","timestamp":"2025-09-04 14:54:09"}
+Raw POST: {"ph":5.51,"tds":2277.83,"turbidity":28.52,"ec":4555.66,"device":"ESP8266","timestamp":"2025-09-04 14:55:09"}
+Raw POST: {"ph":5.56,"tds":2268.07,"turbidity":28.47,"ec":4536.13,"device":"ESP8266","timestamp":"2025-09-04 14:56:09"}
+Raw POST: {"ph":5.56,"tds":2265.63,"turbidity":26.08,"ec":4531.25,"device":"ESP8266","timestamp":"2025-09-04 14:57:10"}
+Raw POST: {"ph":5.56,"tds":2253.42,"turbidity":29.74,"ec":4506.84,"device":"ESP8266","timestamp":"2025-09-04 14:58:10"}
+Raw POST: {"ph":5.56,"tds":2241.21,"turbidity":30.82,"ec":4482.42,"device":"ESP8266","timestamp":"2025-09-04 14:59:10"}
+Raw POST: {"ph":5.54,"tds":2236.33,"turbidity":30.87,"ec":4472.66,"device":"ESP8266","timestamp":"2025-09-04 15:00:10"}
+Raw POST: {"ph":5.56,"tds":2241.21,"turbidity":23.84,"ec":4482.42,"device":"ESP8266","timestamp":"2025-09-04 15:01:10"}
+Raw POST: {"ph":6.08,"tds":2377.93,"turbidity":-5.82,"ec":4755.86,"device":"ESP8266","timestamp":"2025-09-04 15:06:22"}
+Raw POST: {"ph":6.05,"tds":2373.05,"turbidity":-6.45,"ec":4746.09,"device":"ESP8266","timestamp":"2025-09-04 15:07:22"}
+Raw POST: {"ph":6.1,"tds":2351.07,"turbidity":-7.28,"ec":4702.15,"device":"ESP8266","timestamp":"2025-09-04 15:09:25"}
+Raw POST: {"ph":5.4,"tds":2326.66,"turbidity":-10.26,"ec":4653.32,"device":"ESP8266","timestamp":"2025-09-04 15:11:15"}
+Raw POST: {"ph":5.51,"tds":2319.34,"turbidity":-10.9,"ec":4638.67,"device":"ESP8266","timestamp":"2025-09-04 15:12:16"}
+Raw POST: {"ph":5.56,"tds":2351.07,"turbidity":6.55,"ec":4702.15,"device":"ESP8266","timestamp":"2025-09-04 15:15:01"}
+Raw POST: {"ph":5.59,"tds":2331.54,"turbidity":6.36,"ec":4663.09,"device":"ESP8266","timestamp":"2025-09-04 15:17:07"}
+Raw POST: {"ph":5.62,"tds":2319.34,"turbidity":5.48,"ec":4638.67,"device":"ESP8266","timestamp":"2025-09-04 15:18:07"}
+Raw POST: {"ph":5.62,"tds":2314.45,"turbidity":6.06,"ec":4628.91,"device":"ESP8266","timestamp":"2025-09-04 15:19:07"}
+Raw POST: {"ph":5.62,"tds":2297.36,"turbidity":7.28,"ec":4594.73,"device":"ESP8266","timestamp":"2025-09-04 15:20:07"}
+Raw POST: {"ph":5.62,"tds":2290.04,"turbidity":7.43,"ec":4580.08,"device":"ESP8266","timestamp":"2025-09-04 15:21:07"}
+Raw POST: {"ph":5.73,"tds":2272.95,"turbidity":10.51,"ec":4545.9,"device":"ESP8266","timestamp":"2025-09-04 15:22:07"}
+Raw POST: {"ph":5.73,"tds":2263.18,"turbidity":10.36,"ec":4526.37,"device":"ESP8266","timestamp":"2025-09-04 15:23:07"}
+Raw POST: {"ph":5.7,"tds":2250.98,"turbidity":10.31,"ec":4501.95,"device":"ESP8266","timestamp":"2025-09-04 15:24:07"}
+Raw POST: {"ph":5.7,"tds":2241.21,"turbidity":9.19,"ec":4482.42,"device":"ESP8266","timestamp":"2025-09-04 15:25:07"}
+Raw POST: {"ph":5.67,"tds":2236.33,"turbidity":9.48,"ec":4472.66,"device":"ESP8266","timestamp":"2025-09-04 15:26:08"}
+Raw POST: {"ph":5.67,"tds":2229,"turbidity":9.719999,"ec":4458.01,"device":"ESP8266","timestamp":"2025-09-04 15:27:08"}
+Raw POST: {"ph":5.86,"tds":2243.65,"turbidity":10.07,"ec":4487.3,"device":"ESP8266","timestamp":"2025-09-04 15:28:08"}
+Raw POST: {"ph":5.7,"tds":2221.68,"turbidity":10.99,"ec":4443.36,"device":"ESP8266","timestamp":"2025-09-04 15:29:08"}
+Raw POST: {"ph":5.7,"tds":2211.91,"turbidity":10.85,"ec":4423.83,"device":"ESP8266","timestamp":"2025-09-04 15:30:08"}
+Raw POST: {"ph":5.67,"tds":2207.03,"turbidity":10.41,"ec":4414.06,"device":"ESP8266","timestamp":"2025-09-04 15:31:09"}
+Raw POST: {"ph":5.7,"tds":2204.59,"turbidity":10.9,"ec":4409.18,"device":"ESP8266","timestamp":"2025-09-04 15:32:09"}
+Raw POST: {"ph":5.7,"tds":2199.71,"turbidity":10.7,"ec":4399.41,"device":"ESP8266","timestamp":"2025-09-04 15:33:09"}
+Raw POST: {"ph":5.7,"tds":2199.71,"turbidity":10.95,"ec":4399.41,"device":"ESP8266","timestamp":"2025-09-04 15:34:09"}
+Raw POST: {"ph":5.64,"tds":2199.71,"turbidity":9.77,"ec":4399.41,"device":"ESP8266","timestamp":"2025-09-04 15:35:09"}
+Raw POST: {"ph":4.94,"tds":2363.28,"turbidity":4.6,"ec":4726.56,"device":"ESP8266","timestamp":"2025-09-04 15:40:00"}
+Raw POST: {"ph":5.35,"tds":2353.52,"turbidity":6.26,"ec":4707.03,"device":"ESP8266","timestamp":"2025-09-04 15:41:00"}
+Raw POST: {"ph":5.59,"tds":2346.19,"turbidity":6.11,"ec":4692.38,"device":"ESP8266","timestamp":"2025-09-04 15:42:00"}
+Raw POST: {"ph":5.64,"tds":2329.1,"turbidity":6.11,"ec":4658.2,"device":"ESP8266","timestamp":"2025-09-04 15:43:00"}
+Raw POST: {"ph":5.7,"tds":2324.22,"turbidity":6.45,"ec":4648.44,"device":"ESP8266","timestamp":"2025-09-04 15:44:00"}
+Raw POST: {"ph":5.7,"tds":2307.13,"turbidity":2.21,"ec":4614.26,"device":"ESP8266","timestamp":"2025-09-04 15:45:00"}
+Raw POST: {"ph":5.75,"tds":2299.8,"turbidity":6.5,"ec":4599.61,"device":"ESP8266","timestamp":"2025-09-04 15:46:00"}
+Raw POST: {"ph":6,"tds":2326.66,"turbidity":5.72,"ec":4653.32,"device":"ESP8266","timestamp":"2025-09-04 16:08:40"}
+Raw POST: {"ph":6.02,"tds":2304.69,"turbidity":5.96,"ec":4609.38,"device":"ESP8266","timestamp":"2025-09-04 16:10:34"}
+Raw POST: {"ph":5.97,"tds":2299.8,"turbidity":6.65,"ec":4599.61,"device":"ESP8266","timestamp":"2025-09-04 16:11:34"}
+Raw POST: {"ph":6.02,"tds":2285.16,"turbidity":6.4,"ec":4570.31,"device":"ESP8266","timestamp":"2025-09-04 16:12:34"}
+Raw POST: {"ph":6.05,"tds":2282.71,"turbidity":5.82,"ec":4565.43,"device":"ESP8266","timestamp":"2025-09-04 16:13:34"}
+Raw POST: {"ph":6,"tds":2268.07,"turbidity":6.99,"ec":4536.13,"device":"ESP8266","timestamp":"2025-09-04 16:14:34"}
+Raw POST: {"ph":6.1,"tds":2260.74,"turbidity":6.89,"ec":4521.48,"device":"ESP8266","timestamp":"2025-09-04 16:15:34"}
+Raw POST: {"ph":6.08,"tds":2258.3,"turbidity":5.87,"ec":4516.6,"device":"ESP8266","timestamp":"2025-09-04 16:16:34"}
+Raw POST: {"ph":6.1,"tds":2253.42,"turbidity":5.82,"ec":4506.84,"device":"ESP8266","timestamp":"2025-09-04 16:17:34"}
+Raw POST: {"ph":6.81,"tds":2282.71,"turbidity":5.53,"ec":4565.43,"device":"ESP8266","timestamp":"2025-09-04 16:18:34"}
+Raw POST: {"ph":6.1,"tds":2248.54,"turbidity":7.09,"ec":4497.07,"device":"ESP8266","timestamp":"2025-09-04 16:19:34"}
+Raw POST: {"ph":6.1,"tds":2243.65,"turbidity":6.84,"ec":4487.3,"device":"ESP8266","timestamp":"2025-09-04 16:20:35"}
+Raw POST: {"ph":6.95,"tds":2236.33,"turbidity":7.23,"ec":4472.66,"device":"ESP8266","timestamp":"2025-09-04 16:21:35"}
+Raw POST: {"ph":6.1,"tds":2238.77,"turbidity":6.36,"ec":4477.54,"device":"ESP8266","timestamp":"2025-09-04 16:22:35"}
+Raw POST: {"ph":6.1,"tds":2243.65,"turbidity":6.89,"ec":4487.3,"device":"ESP8266","timestamp":"2025-09-04 16:23:35"}
+Raw POST: {"ph":6.13,"tds":2236.33,"turbidity":7.09,"ec":4472.66,"device":"ESP8266","timestamp":"2025-09-04 16:24:35"}
+Raw POST: {"ph":6.13,"tds":2233.89,"turbidity":6.11,"ec":4467.77,"device":"ESP8266","timestamp":"2025-09-04 16:25:35"}
+Raw POST: {"ph":6.13,"tds":2231.45,"turbidity":6.7,"ec":4462.89,"device":"ESP8266","timestamp":"2025-09-04 16:26:35"}
+Raw POST: {"ph":6.13,"tds":2229,"turbidity":6.7,"ec":4458.01,"device":"ESP8266","timestamp":"2025-09-04 16:27:35"}
